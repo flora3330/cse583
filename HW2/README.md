@@ -1,0 +1,1 @@
+I followed the instructions. I didn't use an AI assistant
